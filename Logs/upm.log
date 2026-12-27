@@ -1,0 +1,818 @@
+[2026-12-27T05:58:14.089Z][INFO] Command-line: /home/sai/My_Folders/App_Downloads/Unity/Versions/6000.5.10f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 29991 --ipc-path /tmp/Unity-Upm-29991.sock -l 2 --log-file /home/sai/My_Folders/Unity/Projects/Gift_jam_26/Logs/upm.log
+[2026-12-27T05:58:14.117Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-29991.sock).
+[2026-12-27T05:58:14.117Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-29991.
+[2026-12-27T05:58:15.541Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T05:58:15.555Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T05:58:15.773Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T05:58:15.783Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T05:58:15.965Z][INFO] project:list-packages --> 200 (192 ms)
+[2026-12-27T05:58:20.165Z][INFO] project:list-packages --> 200 (4382 ms)
+[2026-12-27T05:58:20.168Z][INFO] project:add-dependency --> 200 (4627 ms)
+[2026-12-27T05:58:20.276Z][INFO] project:add-dependency --> 200 (4721 ms)
+[2026-12-27T05:58:20.371Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T05:58:20.381Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T05:58:20.399Z][INFO] config:project:get-registries --> 200 (18 ms)
+[2026-12-27T05:58:20.502Z][INFO] project:list-packages --> 200 (130 ms)
+[2026-12-27T05:58:23.369Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T05:58:23.379Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T05:58:23.469Z][INFO] project:add-dependency --> 200 (100 ms)
+[2026-12-27T05:58:23.562Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T05:58:23.576Z][INFO] project:add-dependency --> 200 (197 ms)
+[2026-12-27T05:58:23.582Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T05:58:23.757Z][INFO] project:list-packages --> 200 (195 ms)
+[2026-12-27T05:58:23.781Z][INFO] project:list-packages --> 200 (199 ms)
+[2026-12-27T05:58:26.614Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T05:58:26.725Z][INFO] project:list-packages --> 200 (111 ms)
+[2026-12-27T05:58:26.806Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T05:58:26.809Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-27T05:58:29.848Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T05:58:29.960Z][INFO] project:list-packages --> 200 (113 ms)
+[2026-12-27T05:58:33.479Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T05:58:33.584Z][INFO] project:list-packages --> 200 (106 ms)
+[2026-12-27T06:03:59.145Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:04:04.252Z][INFO] packages:get-packageinfo --> 200 (5107 ms)
+[2026-12-27T06:04:08.273Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:04:08.405Z][INFO] packages:get-packageinfo --> 200 (132 ms)
+[2026-12-27T06:10:27.325Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:10:27.336Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:10:27.771Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:10:27.908Z][INFO] project:list-packages --> 200 (137 ms)
+[2026-12-27T06:10:28.288Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:10:28.415Z][INFO] project:list-packages --> 200 (127 ms)
+[2026-12-27T06:10:28.420Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:10:28.423Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-27T06:10:29.910Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:10:30.391Z][INFO] packages:get-packageinfo --> 200 (481 ms)
+[2026-12-27T06:10:42.316Z][INFO] project:add-dependency --> 200 (14992 ms)
+[2026-12-27T06:10:42.468Z][INFO] project:add-dependency --> 200 (15132 ms)
+[2026-12-27T06:13:20.624Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:13:20.635Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:13:21.052Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:13:21.209Z][INFO] project:list-packages --> 200 (157 ms)
+[2026-12-27T06:13:21.583Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:13:21.725Z][INFO] project:list-packages --> 200 (142 ms)
+[2026-12-27T06:13:21.738Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:13:21.743Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-12-27T06:13:22.915Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:13:24.473Z][INFO] packages:get-packageinfo --> 200 (1559 ms)
+[2026-12-27T06:13:31.033Z][INFO] project:add-dependency --> 200 (10409 ms)
+[2026-12-27T06:13:31.195Z][INFO] project:add-dependency --> 200 (10560 ms)
+[2026-12-27T06:15:31.281Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:15:31.291Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:15:31.615Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:15:31.701Z][INFO] project:list-packages --> 200 (86 ms)
+[2026-12-27T06:15:32.020Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:15:32.118Z][INFO] project:list-packages --> 200 (98 ms)
+[2026-12-27T06:15:32.131Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:15:32.134Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-27T06:15:33.287Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:15:33.449Z][INFO] packages:get-packageinfo --> 200 (162 ms)
+[2026-12-27T06:15:35.621Z][INFO] project:add-dependency --> 200 (4340 ms)
+[2026-12-27T06:15:35.746Z][INFO] project:add-dependency --> 200 (4455 ms)
+[2026-12-27T06:18:28.769Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:18:28.779Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:18:29.215Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:18:29.376Z][INFO] project:list-packages --> 200 (161 ms)
+[2026-12-27T06:18:29.691Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:18:29.788Z][INFO] project:list-packages --> 200 (97 ms)
+[2026-12-27T06:18:29.813Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:18:29.815Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-27T06:18:30.997Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:18:32.486Z][INFO] packages:get-packageinfo --> 200 (1489 ms)
+[2026-12-27T06:18:46.819Z][INFO] project:add-dependency --> 200 (18050 ms)
+[2026-12-27T06:18:46.944Z][INFO] project:add-dependency --> 200 (18165 ms)
+[2026-12-27T06:33:27.278Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:33:27.290Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:33:27.673Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:33:27.792Z][INFO] project:list-packages --> 200 (119 ms)
+[2026-12-27T06:33:28.139Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:33:28.239Z][INFO] project:list-packages --> 200 (100 ms)
+[2026-12-27T06:33:28.260Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:33:28.263Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-27T06:33:29.589Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:33:32.036Z][INFO] packages:get-packageinfo --> 200 (2447 ms)
+[2026-12-27T06:33:40.800Z][INFO] project:add-dependency --> 200 (13522 ms)
+[2026-12-27T06:33:40.926Z][INFO] project:add-dependency --> 200 (13636 ms)
+[2026-12-27T06:37:51.442Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:37:51.453Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:37:51.816Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:37:51.944Z][INFO] project:list-packages --> 200 (128 ms)
+[2026-12-27T06:37:52.292Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:37:52.401Z][INFO] project:list-packages --> 200 (109 ms)
+[2026-12-27T06:37:52.414Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:37:52.416Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-27T06:37:53.781Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:37:55.551Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:37:56.509Z][INFO] packages:get-packageinfo --> 200 (2728 ms)
+[2026-12-27T06:37:56.510Z][INFO] packages:get-packageinfo --> 200 (959 ms)
+[2026-12-27T06:38:07.271Z][INFO] project:add-dependency --> 200 (15829 ms)
+[2026-12-27T06:38:07.360Z][INFO] project:add-dependency --> 200 (15907 ms)
+[2026-12-27T06:40:36.443Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:40:36.453Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:40:36.858Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:40:37.027Z][INFO] project:list-packages --> 200 (169 ms)
+[2026-12-27T06:40:37.357Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:40:37.487Z][INFO] project:list-packages --> 200 (130 ms)
+[2026-12-27T06:40:37.498Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:40:37.500Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-27T06:40:38.632Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:40:38.646Z][INFO] packages:get-packageinfo --> 200 (14 ms)
+[2026-12-27T06:40:40.300Z][INFO] project:add-dependency --> 200 (3857 ms)
+[2026-12-27T06:40:40.425Z][INFO] project:add-dependency --> 200 (3972 ms)
+[2026-12-27T06:40:53.424Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:40:53.434Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:40:53.522Z][INFO] project:add-dependency --> 200 (98 ms)
+[2026-12-27T06:40:53.616Z][INFO] project:add-dependency --> 200 (182 ms)
+[2026-12-27T06:40:53.626Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:40:53.716Z][INFO] project:list-packages --> 200 (90 ms)
+[2026-12-27T06:40:54.062Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:40:54.151Z][INFO] project:list-packages --> 200 (89 ms)
+[2026-12-27T06:40:54.183Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:40:54.185Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-27T06:40:57.292Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:40:57.306Z][INFO] packages:get-packageinfo --> 200 (14 ms)
+[2026-12-27T06:42:16.653Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:42:16.663Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:42:16.987Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:42:17.075Z][INFO] project:list-packages --> 200 (89 ms)
+[2026-12-27T06:42:17.412Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:42:17.505Z][INFO] project:list-packages --> 200 (93 ms)
+[2026-12-27T06:42:17.523Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:42:17.526Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-27T06:42:18.770Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:42:20.678Z][INFO] packages:get-packageinfo --> 200 (1908 ms)
+[2026-12-27T06:42:22.387Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:42:22.397Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:42:22.559Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:42:22.657Z][INFO] project:list-packages --> 200 (98 ms)
+[2026-12-27T06:42:22.994Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:42:23.087Z][INFO] project:list-packages --> 200 (93 ms)
+[2026-12-27T06:42:23.116Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:42:23.118Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-27T06:42:24.312Z][INFO] project:add-dependency --> 200 (7659 ms)
+[2026-12-27T06:42:24.413Z][INFO] project:add-dependency --> 200 (7750 ms)
+[2026-12-27T06:42:24.534Z][INFO] project:add-dependency --> 200 (2147 ms)
+[2026-12-27T06:42:24.647Z][INFO] project:add-dependency --> 200 (2250 ms)
+[2026-12-27T06:42:25.992Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:42:26.013Z][INFO] packages:get-packageinfo --> 200 (21 ms)
+[2026-12-27T06:43:03.756Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:43:03.766Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:43:03.928Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:43:04.042Z][INFO] project:list-packages --> 200 (114 ms)
+[2026-12-27T06:43:04.333Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:43:04.428Z][INFO] project:list-packages --> 200 (95 ms)
+[2026-12-27T06:43:04.455Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:43:04.458Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-27T06:43:07.361Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:43:09.000Z][INFO] packages:get-packageinfo --> 200 (1639 ms)
+[2026-12-27T06:43:15.683Z][INFO] project:add-dependency --> 200 (11927 ms)
+[2026-12-27T06:43:15.781Z][INFO] project:add-dependency --> 200 (12015 ms)
+[2026-12-27T06:45:25.894Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:45:25.904Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:45:26.238Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:45:26.354Z][INFO] project:list-packages --> 200 (116 ms)
+[2026-12-27T06:45:26.684Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:45:26.788Z][INFO] project:list-packages --> 200 (104 ms)
+[2026-12-27T06:45:26.826Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:45:26.830Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-12-27T06:45:27.840Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:45:28.965Z][INFO] packages:get-packageinfo --> 200 (1125 ms)
+[2026-12-27T06:45:36.353Z][INFO] project:add-dependency --> 200 (10459 ms)
+[2026-12-27T06:45:36.454Z][INFO] project:add-dependency --> 200 (10550 ms)
+[2026-12-27T06:45:54.684Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:45:54.694Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:45:54.765Z][INFO] project:add-dependency --> 200 (81 ms)
+[2026-12-27T06:45:54.844Z][INFO] project:add-dependency --> 200 (150 ms)
+[2026-12-27T06:45:55.038Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:45:55.124Z][INFO] project:list-packages --> 200 (86 ms)
+[2026-12-27T06:45:55.443Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:45:55.536Z][INFO] project:list-packages --> 200 (93 ms)
+[2026-12-27T06:45:55.555Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:45:55.557Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-27T06:45:56.811Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:45:56.831Z][INFO] packages:get-packageinfo --> 200 (21 ms)
+[2026-12-27T06:46:39.008Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:46:39.014Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:46:39.338Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:46:39.438Z][INFO] project:list-packages --> 200 (100 ms)
+[2026-12-27T06:46:39.753Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:46:39.869Z][INFO] project:list-packages --> 200 (116 ms)
+[2026-12-27T06:46:39.875Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:46:39.878Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-27T06:46:41.191Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:46:41.975Z][INFO] packages:get-packageinfo --> 200 (784 ms)
+[2026-12-27T06:46:44.106Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:46:44.116Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:46:44.278Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:46:44.389Z][INFO] project:list-packages --> 200 (111 ms)
+[2026-12-27T06:46:44.683Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:46:44.772Z][INFO] project:list-packages --> 200 (89 ms)
+[2026-12-27T06:46:44.805Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:46:44.807Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-27T06:46:47.712Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:46:47.733Z][INFO] packages:get-packageinfo --> 200 (21 ms)
+[2026-12-27T06:46:48.755Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:46:48.767Z][INFO] packages:get-packageinfo --> 200 (12 ms)
+[2026-12-27T06:46:53.856Z][INFO] project:add-dependency --> 200 (14848 ms)
+[2026-12-27T06:46:53.965Z][INFO] project:add-dependency --> 200 (14951 ms)
+[2026-12-27T06:46:54.051Z][INFO] project:add-dependency --> 200 (9945 ms)
+[2026-12-27T06:46:54.140Z][INFO] project:add-dependency --> 200 (10024 ms)
+[2026-12-27T06:47:47.931Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:47:47.941Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:47:48.103Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:47:48.194Z][INFO] project:list-packages --> 200 (90 ms)
+[2026-12-27T06:47:48.508Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:47:48.600Z][INFO] project:list-packages --> 200 (92 ms)
+[2026-12-27T06:47:48.630Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:47:48.632Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-27T06:47:51.648Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:47:59.338Z][INFO] packages:get-packageinfo --> 200 (7690 ms)
+[2026-12-27T06:48:20.450Z][INFO] project:add-dependency --> 200 (32519 ms)
+[2026-12-27T06:48:21.573Z][INFO] project:add-dependency --> 200 (33632 ms)
+[2026-12-27T06:49:52.683Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:49:52.694Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:49:53.027Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:49:53.111Z][INFO] project:list-packages --> 200 (84 ms)
+[2026-12-27T06:49:53.432Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:49:53.523Z][INFO] project:list-packages --> 200 (91 ms)
+[2026-12-27T06:49:53.543Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:49:53.546Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-27T06:49:54.810Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:49:56.043Z][INFO] packages:get-packageinfo --> 200 (1233 ms)
+[2026-12-27T06:49:57.768Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:49:57.778Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:49:57.940Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:49:58.028Z][INFO] project:list-packages --> 200 (88 ms)
+[2026-12-27T06:49:58.354Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:49:58.447Z][INFO] project:list-packages --> 200 (93 ms)
+[2026-12-27T06:49:58.466Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:49:58.468Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-27T06:50:01.444Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:50:01.457Z][INFO] packages:get-packageinfo --> 200 (13 ms)
+[2026-12-27T06:50:20.839Z][INFO] project:add-dependency --> 200 (28156 ms)
+[2026-12-27T06:50:20.953Z][INFO] project:add-dependency --> 200 (28259 ms)
+[2026-12-27T06:50:21.043Z][INFO] project:add-dependency --> 200 (23275 ms)
+[2026-12-27T06:50:21.123Z][INFO] project:add-dependency --> 200 (23345 ms)
+[2026-12-27T06:51:11.023Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:51:11.035Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:51:11.368Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:51:11.454Z][INFO] project:list-packages --> 200 (86 ms)
+[2026-12-27T06:51:11.793Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:51:11.885Z][INFO] project:list-packages --> 200 (92 ms)
+[2026-12-27T06:51:11.915Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:51:11.917Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-27T06:51:12.846Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:51:13.225Z][INFO] packages:get-packageinfo --> 200 (379 ms)
+[2026-12-27T06:51:24.193Z][INFO] project:add-dependency --> 200 (13170 ms)
+[2026-12-27T06:51:24.303Z][INFO] project:add-dependency --> 200 (13268 ms)
+[2026-12-27T06:51:42.662Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:51:42.672Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:51:43.006Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:51:43.091Z][INFO] project:list-packages --> 200 (85 ms)
+[2026-12-27T06:51:43.421Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:51:43.514Z][INFO] project:list-packages --> 200 (93 ms)
+[2026-12-27T06:51:43.543Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:51:43.545Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-27T06:51:44.649Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:51:46.295Z][INFO] packages:get-packageinfo --> 200 (1646 ms)
+[2026-12-27T06:51:46.393Z][INFO] project:add-dependency --> 200 (3731 ms)
+[2026-12-27T06:51:46.513Z][INFO] project:add-dependency --> 200 (3841 ms)
+[2026-12-27T06:51:47.362Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:51:47.373Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:51:47.545Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:51:47.631Z][INFO] project:list-packages --> 200 (86 ms)
+[2026-12-27T06:51:47.970Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:51:48.062Z][INFO] project:list-packages --> 200 (92 ms)
+[2026-12-27T06:51:48.091Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:51:48.094Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-27T06:51:50.143Z][INFO] project:add-dependency --> 200 (2781 ms)
+[2026-12-27T06:51:50.242Z][INFO] project:add-dependency --> 200 (2869 ms)
+[2026-12-27T06:51:50.966Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:51:50.987Z][INFO] packages:get-packageinfo --> 200 (21 ms)
+[2026-12-27T06:52:56.999Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:52:57.009Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:52:57.171Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:52:57.254Z][INFO] project:list-packages --> 200 (83 ms)
+[2026-12-27T06:52:57.596Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:52:57.699Z][INFO] project:list-packages --> 200 (103 ms)
+[2026-12-27T06:52:57.718Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:52:57.720Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-27T06:53:00.626Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:53:00.638Z][INFO] packages:get-packageinfo --> 200 (12 ms)
+[2026-12-27T06:53:04.428Z][INFO] project:add-dependency --> 200 (7429 ms)
+[2026-12-27T06:53:04.510Z][INFO] project:add-dependency --> 200 (7501 ms)
+[2026-12-27T06:53:40.285Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:53:40.295Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:53:40.629Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:53:40.717Z][INFO] project:list-packages --> 200 (88 ms)
+[2026-12-27T06:53:41.044Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:53:41.148Z][INFO] project:list-packages --> 200 (104 ms)
+[2026-12-27T06:53:41.155Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:53:41.157Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-27T06:53:42.260Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:53:46.320Z][INFO] packages:get-packageinfo --> 200 (4060 ms)
+[2026-12-27T06:53:47.060Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:53:47.071Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:53:47.243Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:53:47.341Z][INFO] project:list-packages --> 200 (98 ms)
+[2026-12-27T06:53:47.658Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:53:47.747Z][INFO] project:list-packages --> 200 (89 ms)
+[2026-12-27T06:53:47.769Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:53:47.771Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-27T06:53:50.756Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:53:50.773Z][INFO] packages:get-packageinfo --> 200 (17 ms)
+[2026-12-27T06:53:55.898Z][INFO] project:add-dependency --> 200 (15613 ms)
+[2026-12-27T06:53:55.984Z][INFO] project:add-dependency --> 200 (15689 ms)
+[2026-12-27T06:53:56.072Z][INFO] project:add-dependency --> 200 (9012 ms)
+[2026-12-27T06:53:56.164Z][INFO] project:add-dependency --> 200 (9094 ms)
+[2026-12-27T06:55:48.407Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:55:48.417Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:55:48.751Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:55:48.854Z][INFO] project:list-packages --> 200 (103 ms)
+[2026-12-27T06:55:49.166Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:55:49.274Z][INFO] project:list-packages --> 200 (108 ms)
+[2026-12-27T06:55:49.288Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:55:49.291Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-27T06:55:50.361Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:55:52.278Z][INFO] packages:get-packageinfo --> 200 (1917 ms)
+[2026-12-27T06:55:54.652Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:55:54.662Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:55:54.824Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:55:54.929Z][INFO] project:list-packages --> 200 (105 ms)
+[2026-12-27T06:55:55.249Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:55:55.346Z][INFO] project:list-packages --> 200 (96 ms)
+[2026-12-27T06:55:55.371Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:55:55.374Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-27T06:55:58.469Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:55:58.481Z][INFO] packages:get-packageinfo --> 200 (12 ms)
+[2026-12-27T06:55:58.829Z][INFO] project:add-dependency --> 200 (10422 ms)
+[2026-12-27T06:55:58.916Z][INFO] project:add-dependency --> 200 (10499 ms)
+[2026-12-27T06:55:59.002Z][INFO] project:add-dependency --> 200 (4350 ms)
+[2026-12-27T06:55:59.088Z][INFO] project:add-dependency --> 200 (4426 ms)
+[2026-12-27T06:57:14.375Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:57:14.385Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:57:14.729Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:57:14.822Z][INFO] project:list-packages --> 200 (93 ms)
+[2026-12-27T06:57:15.174Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:57:15.296Z][INFO] project:list-packages --> 200 (122 ms)
+[2026-12-27T06:57:15.306Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:57:15.310Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-12-27T06:57:16.450Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:57:17.799Z][INFO] packages:get-packageinfo --> 200 (1349 ms)
+[2026-12-27T06:57:22.387Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:57:22.388Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:57:22.411Z][INFO] project:add-dependency --> 200 (8036 ms)
+[2026-12-27T06:57:22.495Z][INFO] project:add-dependency --> 200 (8110 ms)
+[2026-12-27T06:57:22.574Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:57:22.619Z][INFO] project:add-dependency --> 200 (232 ms)
+[2026-12-27T06:57:22.720Z][INFO] project:list-packages --> 200 (146 ms)
+[2026-12-27T06:57:22.770Z][INFO] project:add-dependency --> 200 (382 ms)
+[2026-12-27T06:57:22.992Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:57:23.078Z][INFO] project:list-packages --> 200 (86 ms)
+[2026-12-27T06:57:23.114Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:57:23.116Z][INFO] config:project:get-registries --> 200 (2 ms)
+[2026-12-27T06:57:26.221Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:57:26.233Z][INFO] packages:get-packageinfo --> 200 (12 ms)
+[2026-12-27T06:58:26.042Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:58:26.053Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:58:26.498Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:58:26.590Z][INFO] project:list-packages --> 200 (92 ms)
+[2026-12-27T06:58:26.954Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:58:27.070Z][INFO] project:list-packages --> 200 (116 ms)
+[2026-12-27T06:58:27.086Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:58:27.089Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-27T06:58:28.322Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:58:32.865Z][INFO] packages:get-packageinfo --> 200 (4544 ms)
+[2026-12-27T06:58:37.915Z][INFO] project:add-dependency --> 200 (11873 ms)
+[2026-12-27T06:58:38.029Z][INFO] project:add-dependency --> 200 (11977 ms)
+[2026-12-27T06:59:39.135Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T06:59:39.146Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T06:59:39.327Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:59:39.421Z][INFO] project:list-packages --> 200 (94 ms)
+[2026-12-27T06:59:39.773Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T06:59:39.876Z][INFO] project:list-packages --> 200 (103 ms)
+[2026-12-27T06:59:39.894Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T06:59:39.897Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-27T06:59:42.996Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T06:59:43.931Z][INFO] packages:get-packageinfo --> 200 (935 ms)
+[2026-12-27T06:59:47.654Z][INFO] project:add-dependency --> 200 (8519 ms)
+[2026-12-27T06:59:47.743Z][INFO] project:add-dependency --> 200 (8597 ms)
+[2026-12-27T07:00:15.136Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-12-27T07:00:15.146Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-12-27T07:00:15.308Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T07:00:15.415Z][INFO] project:list-packages --> 200 (107 ms)
+[2026-12-27T07:00:15.785Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T07:00:15.880Z][INFO] project:list-packages --> 200 (95 ms)
+[2026-12-27T07:00:15.896Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T07:00:15.899Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-27T07:00:19.008Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider"
+}
+[2026-12-27T07:00:19.436Z][INFO] packages:get-packageinfo --> 200 (428 ms)
+[2026-12-27T07:00:23.175Z][INFO] project:add-dependency --> 200 (8039 ms)
+[2026-12-27T07:00:23.268Z][INFO] project:add-dependency --> 200 (8122 ms)
+[2026-12-27T07:01:01.805Z][INFO] Received shutdown request (SIGINT), shutting down Unity Package Manager
