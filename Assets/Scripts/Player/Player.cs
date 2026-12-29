@@ -9,7 +9,7 @@ public class Player : MonoBehaviour
     private CharacterController playerController;
     
     private float moveSpeed = 5;
-    private float shootSpeed = 10;
+    private float shootSpeed = 50;
     private float rotationSpeed = 5;
 
     private void Start()
@@ -38,7 +38,8 @@ public class Player : MonoBehaviour
 
     void HandleRotation()
     {
-        Vector3 lookDir = (GameInput.Instance.GetMouseWorldPosition() - transform.position).normalized;
+        Vector3 rawDir = (GameInput.Instance.GetMouseWorldPosition() - transform.position);
+        Vector3 lookDir = new Vector3(rawDir.x,0,rawDir.z).normalized;
         Debug.DrawRay(transform.position, lookDir, Color.red);
         
         transform.forward = Vector3.Slerp(transform.forward, lookDir, rotationSpeed * Time.fixedDeltaTime);
